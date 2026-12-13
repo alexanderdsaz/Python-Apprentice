@@ -16,8 +16,20 @@ tina = turtle.Turtle()                  # Create a turtle named tina
 
 # Use tina.forward() and tina.left() to draw a pentagon
 # Make each side of the pentagon a different color with 
-# tina.pencolor()
+tina.pencolor("red")
+tina.forward(190)
+tina.pencolor("blue")
+tina.left(72)
+tina.forward(190)
+tina.pencolor("yellow")
+tina.left(72)
+tina.forward(190)
+tina.pencolor("green")
+tina.left(72)
+tina.forward(190)
+tina.pencolor("orange")
+tina.left(72)
+tina.forward(190)
 
-... # Your code here
 
 turtle.exitonclick()                    # Close the window when we click on it

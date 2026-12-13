@@ -1,6 +1,6 @@
 """
 # 10_Turtle_Tricks.py
-
+`
 In this exercise, you will use Tina the Turtle to draw an equilateral triangle.
 
 - Use the commands: tina.forward() and tina.left() to draw the three sides of the triangle.
@@ -18,6 +18,16 @@ tina = turtle.Turtle()                  # Create a turtle named tina
 # Make each side of the triangle a different color with 
 # tina.pencolor()
 
-... # Your code here
+tina.pencolor("red")
+tina.forward(270)
+tina.pencolor("yellow")
+tina.left(120)
+tina.forward(270)
+tina.pencolor("blue")
+tina.left(120)
+tina.forward(270)
+           
+
+        
 
 turtle.exitonclick()                    # Close the window when we click on it
